@@ -65,6 +65,31 @@ def fetch_fred_series(series_id, limit=15):
         return []
 
 
+def fetch_treasury_yield_latest():
+    """财政部当日收益率曲线（yield.xml）：取最新一天的 2Y/10Y。
+    与 FRED DGS 同为 H.15 票面收益率口径，但当天美东傍晚即发布，
+    用来覆盖 FRED 滞后一个工作日的那一天。失败返回 None。"""
+    url = "https://home.treasury.gov/sites/default/files/interest-rates/yield.xml"
+    try:
+        r = requests.get(url, headers=HEADERS, timeout=15)
+        r.raise_for_status()
+        best = None
+        for block in re.findall(r"<G_NEW_DATE>(.*?)</G_NEW_DATE>", r.text, re.S):
+            md = re.search(r"<NEW_DATE>(\d{2})-(\d{2})-(\d{4})</NEW_DATE>", block)
+            m2 = re.search(r"<BC_2YEAR>([\d.]+)</BC_2YEAR>", block)
+            m10 = re.search(r"<BC_10YEAR>([\d.]+)</BC_10YEAR>", block)
+            if not (md and m2 and m10):
+                continue
+            iso = f"{md.group(3)}-{md.group(1)}-{md.group(2)}"
+            cand = (iso, f"{md.group(1)}/{md.group(2)}", float(m2.group(1)), float(m10.group(1)))
+            if best is None or cand[0] > best[0]:
+                best = cand
+        return best
+    except Exception as e:
+        print(f"Treasury yield fetch failed: {e}")
+        return None
+
+
 def fetch_cnn_fear_greed():
     url = "https://production.dataviz.cnn.io/index/fearandgreed/graphdata"
     headers = {**HEADERS, "Referer": "https://edition.cnn.com/"}
@@ -601,11 +626,32 @@ def main():
             credit_detail["ccc_oas_bps"] = int(round(ccc[-1][1] * 100))
         data["credit_detail"] = credit_detail
 
-    # 5. FRED 美债利率 + 真实基准利率 (EFFR)
+    # 5. 美债利率 + 真实基准利率 (EFFR)
+    # FRED DGS 做历史序列，但滞后一个工作日；财政部当日曲线同口径、当天发布，
+    # 用它覆盖/追加最新一天，使利率与股价同日。TIPS 仍走 FRED（滞后一天）。
     y10 = fetch_fred_series("DGS10", limit=15)
     y2 = fetch_fred_series("DGS2", limit=15)
     tips10 = fetch_fred_series("DFII10", limit=5)
     dff = fetch_fred_series("DFF", limit=5)
+    _old_rates = data.get("rates") or {}
+    if not y10 and _old_rates.get("dates"):
+        y10 = list(zip(_old_rates["dates"], _old_rates["y10"]))
+    if not y2 and _old_rates.get("dates"):
+        y2 = list(zip(_old_rates["dates"], _old_rates["y2"]))
+    _t = fetch_treasury_yield_latest()
+    if _t and y10 and y2:
+        _t_iso, _t_md, _t_y2, _t_y10 = _t
+        _lm, _ld = map(int, y10[-1][0].split("/"))
+        _ly = int(_t_iso[:4]) - (1 if (_lm == 12 and int(_t_iso[5:7]) == 1) else 0)
+        _last_iso = f"{_ly:04d}-{_lm:02d}-{_ld:02d}"
+        if _t_iso == _last_iso:
+            y10[-1] = (_t_md, _t_y10)
+            y2[-1] = (_t_md, _t_y2)
+        elif _t_iso > _last_iso:
+            y10.append((_t_md, _t_y10))
+            y2.append((_t_md, _t_y2))
+        y10 = y10[-15:]
+        y2 = y2[-15:]
     if y10 and y2:
         y10_val, y2_val = y10[-1][1], y2[-1][1]
         data["rates"] = {
