@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 01:00 UTC",
+  "updated_at": "2026-12-04 02:31 UTC",
   "spx": {
     "dates": [
       "11/12",
@@ -237,7 +237,7 @@
     "action": "加息25bp",
     "direction": "hike",
     "prob": 94.6,
-    "runner_up": "次选 加息50+bp 4.5%",
+    "runner_up": "次选 加息50+bp 4.3%",
     "event_title": "Fed Decision in December?"
   },
   "cftc_spx": {
