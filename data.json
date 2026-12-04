@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 02:31 UTC",
+  "updated_at": "2026-12-04 10:41 UTC",
   "spx": {
     "dates": [
       "11/12",
@@ -81,9 +81,9 @@
   "vix_term": {
     "VIX1D": 15.13,
     "VIX9D": 17.99,
-    "VIX": 18.46,
+    "VIX": 20.59,
     "VIX3M": 20.31,
-    "ratio": 0.91
+    "ratio": 1.01
   },
   "hy_oas": {
     "dates": [
@@ -177,7 +177,7 @@
     "spread_2s10s": 0.22,
     "tips10": 2.91
   },
-  "cnn": 47.2,
+  "cnn": 47.1,
   "s5fi": 64.6,
   "aaii": {
     "dates": [
@@ -227,17 +227,17 @@
   },
   "fed_policy": {
     "effr": 3.89,
-    "implied_rate": 4.18,
+    "implied_rate": 4.35,
     "source": "ZQ期货",
-    "diff_bps": 29
+    "diff_bps": 46
   },
-  "put_call": 0.61,
+  "put_call": 0.59,
   "polymarket_fed": {
     "meeting": "12月议息",
     "action": "加息25bp",
     "direction": "hike",
-    "prob": 94.6,
-    "runner_up": "次选 加息50+bp 4.3%",
+    "prob": 94.0,
+    "runner_up": "次选 加息50+bp 4.7%",
     "event_title": "Fed Decision in December?"
   },
   "cftc_spx": {
