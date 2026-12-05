@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 00:29 UTC",
+  "updated_at": "2026-12-05 02:55 UTC",
   "spx": {
     "dates": [
       "11/13",
@@ -178,7 +178,7 @@
     "tips10": 2.95
   },
   "cnn": 39.8,
-  "s5fi": 64.93,
+  "s5fi": 65.0,
   "aaii": {
     "dates": [
       "10/15",
@@ -236,7 +236,7 @@
     "meeting": "12月议息",
     "action": "加息25bp",
     "direction": "hike",
-    "prob": 96.5,
+    "prob": 96.4,
     "runner_up": "次选 按兵不动 1.8%",
     "event_title": "Fed Decision in December?"
   },
