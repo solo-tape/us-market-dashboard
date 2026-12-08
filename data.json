@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 07:08 UTC",
+  "updated_at": "2026-12-08 10:51 UTC",
   "spx": {
     "dates": [
       "11/16",
@@ -81,9 +81,9 @@
   "vix_term": {
     "VIX1D": 17.94,
     "VIX9D": 25.38,
-    "VIX": 23.26,
+    "VIX": 22.43,
     "VIX3M": 23.8,
-    "ratio": 0.98
+    "ratio": 0.94
   },
   "hy_oas": {
     "dates": [
@@ -227,9 +227,9 @@
   },
   "fed_policy": {
     "effr": 3.89,
-    "implied_rate": 4.32,
+    "implied_rate": 4.58,
     "source": "ZQ期货",
-    "diff_bps": 43
+    "diff_bps": 69
   },
   "put_call": 0.57,
   "polymarket_fed": {
@@ -237,7 +237,7 @@
     "action": "加息25bp",
     "direction": "hike",
     "prob": 97.8,
-    "runner_up": "次选 按兵不动 1.4%",
+    "runner_up": "次选 按兵不动 1.1%",
     "event_title": "Fed Decision in December?"
   },
   "cftc_spx": {
