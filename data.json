@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 00:01 UTC",
+  "updated_at": "2026-12-08 07:08 UTC",
   "spx": {
     "dates": [
       "11/16",
@@ -231,12 +231,12 @@
     "source": "ZQ期货",
     "diff_bps": 43
   },
-  "put_call": 0.59,
+  "put_call": 0.57,
   "polymarket_fed": {
     "meeting": "12月议息",
     "action": "加息25bp",
     "direction": "hike",
-    "prob": 97.5,
+    "prob": 97.8,
     "runner_up": "次选 按兵不动 1.4%",
     "event_title": "Fed Decision in December?"
   },
