@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 00:29 UTC",
+  "updated_at": "2026-12-09 05:53 UTC",
   "spx": {
     "dates": [
       "11/17",
@@ -177,8 +177,8 @@
     "spread_2s10s": 0.18,
     "tips10": 2.89
   },
-  "cnn": 30.7,
-  "s5fi": 60.76,
+  "cnn": 30.6,
+  "s5fi": 60.96,
   "aaii": {
     "dates": [
       "10/15",
@@ -227,17 +227,17 @@
   },
   "fed_policy": {
     "effr": 3.89,
-    "implied_rate": 4.17,
+    "implied_rate": 4.32,
     "source": "ZQ期货",
-    "diff_bps": 28
+    "diff_bps": 43
   },
-  "put_call": 0.57,
+  "put_call": 0.58,
   "polymarket_fed": {
     "meeting": "12月议息",
     "action": "加息25bp",
     "direction": "hike",
-    "prob": 98.0,
-    "runner_up": "次选 按兵不动 0.9%",
+    "prob": 98.2,
+    "runner_up": "次选 按兵不动 0.8%",
     "event_title": "Fed Decision in December?"
   },
   "cftc_spx": {
