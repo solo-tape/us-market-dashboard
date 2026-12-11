@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 00:29 UTC",
+  "updated_at": "2026-12-11 10:56 UTC",
   "spx": {
     "dates": [
       "11/19",
@@ -81,9 +81,9 @@
   "vix_term": {
     "VIX1D": 27.1,
     "VIX9D": 28.34,
-    "VIX": 26.23,
+    "VIX": 26.08,
     "VIX3M": 25.83,
-    "ratio": 1.02
+    "ratio": 1.01
   },
   "hy_oas": {
     "dates": [
@@ -236,8 +236,8 @@
     "meeting": "1月议息",
     "action": "加息25bp",
     "direction": "hike",
-    "prob": 64.5,
-    "runner_up": "次选 按兵不动 32.5%",
+    "prob": 66.5,
+    "runner_up": "次选 按兵不动 31.5%",
     "event_title": "Fed Decision in January?"
   },
   "cftc_spx": {
