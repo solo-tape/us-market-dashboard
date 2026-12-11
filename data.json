@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 14:56 UTC",
+  "updated_at": "2026-12-11 17:06 UTC",
   "spx": {
     "dates": [
       "11/20",
@@ -33,11 +33,11 @@
       7257.08,
       7258.07,
       7046.57,
-      7050.81
+      7102.51
     ],
-    "ma50": 7509.37,
-    "ma200": 7373.97,
-    "latest": 7050.81
+    "ma50": 7510.4,
+    "ma200": 7374.23,
+    "latest": 7102.51
   },
   "sox": {
     "dates": [
@@ -72,18 +72,18 @@
       8933.82,
       9228.14,
       8794.95,
-      8931.06
+      9145.77
     ],
-    "latest": 8931.06,
-    "sox_spx_ratio": 1.267,
+    "latest": 9145.77,
+    "sox_spx_ratio": 1.288,
     "sox_spx_50ma": 1.397
   },
   "vix_term": {
-    "VIX1D": 20.24,
-    "VIX9D": 27.34,
-    "VIX": 25.94,
-    "VIX3M": 25.71,
-    "ratio": 1.01
+    "VIX1D": 20.1,
+    "VIX9D": 24.79,
+    "VIX": 23.81,
+    "VIX3M": 24.32,
+    "ratio": 0.98
   },
   "hy_oas": {
     "dates": [
@@ -178,7 +178,7 @@
     "tips10": 2.81
   },
   "cnn": 25.2,
-  "s5fi": 44.73,
+  "s5fi": 47.12,
   "aaii": {
     "dates": [
       "10/22",
@@ -227,17 +227,17 @@
   },
   "fed_policy": {
     "effr": 3.89,
-    "implied_rate": 4.32,
+    "implied_rate": 4.33,
     "source": "ZQ期货",
-    "diff_bps": 43
+    "diff_bps": 44
   },
   "put_call": 0.58,
   "polymarket_fed": {
     "meeting": "1月议息",
     "action": "加息25bp",
     "direction": "hike",
-    "prob": 67.5,
-    "runner_up": "次选 按兵不动 30.5%",
+    "prob": 69.5,
+    "runner_up": "次选 按兵不动 28.5%",
     "event_title": "Fed Decision in January?"
   },
   "cftc_spx": {
