@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 17:06 UTC",
+  "updated_at": "2026-12-12 00:29 UTC",
   "spx": {
     "dates": [
       "11/20",
@@ -33,11 +33,11 @@
       7257.08,
       7258.07,
       7046.57,
-      7102.51
+      7066.17
     ],
-    "ma50": 7510.4,
-    "ma200": 7374.23,
-    "latest": 7102.51
+    "ma50": 7509.68,
+    "ma200": 7374.05,
+    "latest": 7066.17
   },
   "sox": {
     "dates": [
@@ -72,18 +72,18 @@
       8933.82,
       9228.14,
       8794.95,
-      9145.77
+      9167.84
     ],
-    "latest": 9145.77,
-    "sox_spx_ratio": 1.288,
+    "latest": 9167.84,
+    "sox_spx_ratio": 1.297,
     "sox_spx_50ma": 1.397
   },
   "vix_term": {
-    "VIX1D": 20.1,
-    "VIX9D": 24.79,
-    "VIX": 23.81,
-    "VIX3M": 24.32,
-    "ratio": 0.98
+    "VIX1D": 24.0,
+    "VIX9D": 23.29,
+    "VIX": 23.25,
+    "VIX3M": 24.22,
+    "ratio": 0.96
   },
   "hy_oas": {
     "dates": [
@@ -124,7 +124,6 @@
   },
   "rates": {
     "dates": [
-      "11/19",
       "11/20",
       "11/23",
       "11/24",
@@ -138,10 +137,10 @@
       "12/07",
       "12/08",
       "12/09",
-      "12/10"
+      "12/10",
+      "12/11"
     ],
     "y10": [
-      5.04,
       4.92,
       4.92,
       4.91,
@@ -155,10 +154,10 @@
       5.01,
       5.01,
       4.92,
-      4.93
+      4.93,
+      4.88
     ],
     "y2": [
-      4.76,
       4.63,
       4.63,
       4.63,
@@ -172,13 +171,14 @@
       4.79,
       4.83,
       4.78,
-      4.78
+      4.78,
+      4.74
     ],
-    "spread_2s10s": 0.15,
-    "tips10": 2.81
+    "spread_2s10s": 0.14,
+    "tips10": 2.8
   },
-  "cnn": 25.2,
-  "s5fi": 47.12,
+  "cnn": 24.5,
+  "s5fi": 41.55,
   "aaii": {
     "dates": [
       "10/22",
@@ -226,28 +226,28 @@
     "ccc_oas_bps": 1381
   },
   "fed_policy": {
-    "effr": 3.89,
-    "implied_rate": 4.33,
+    "effr": 4.14,
+    "implied_rate": 4.34,
     "source": "ZQ期货",
-    "diff_bps": 44
+    "diff_bps": 20
   },
   "put_call": 0.58,
   "polymarket_fed": {
     "meeting": "1月议息",
     "action": "加息25bp",
     "direction": "hike",
-    "prob": 69.5,
-    "runner_up": "次选 按兵不动 28.5%",
+    "prob": 74.5,
+    "runner_up": "次选 按兵不动 23.5%",
     "event_title": "Fed Decision in January?"
   },
   "cftc_spx": {
-    "report_date": "12/01",
-    "asset_mgr_net_pct": 44.49,
-    "asset_mgr_net_k": 931.4,
-    "asset_mgr_pct_rank_1y": 16.3,
-    "asset_mgr_wow_pct": 2.4,
-    "lev_funds_net_pct": -11.86,
-    "lev_funds_net_k": -248.4,
+    "report_date": "12/08",
+    "asset_mgr_net_pct": 43.12,
+    "asset_mgr_net_k": 929.9,
+    "asset_mgr_pct_rank_1y": 12.5,
+    "asset_mgr_wow_pct": -1.37,
+    "lev_funds_net_pct": -10.61,
+    "lev_funds_net_k": -228.9,
     "weeks": 52
   },
   "naaim": 51.2,
