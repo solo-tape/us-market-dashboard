@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 00:29 UTC",
+  "updated_at": "2026-12-12 11:12 UTC",
   "spx": {
     "dates": [
       "11/20",
@@ -178,7 +178,7 @@
     "tips10": 2.8
   },
   "cnn": 24.5,
-  "s5fi": 41.55,
+  "s5fi": 41.75,
   "aaii": {
     "dates": [
       "10/22",
@@ -227,9 +227,9 @@
   },
   "fed_policy": {
     "effr": 4.14,
-    "implied_rate": 4.34,
+    "implied_rate": 4.07,
     "source": "ZQ期货",
-    "diff_bps": 20
+    "diff_bps": -7
   },
   "put_call": 0.58,
   "polymarket_fed": {
