@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 01:48 UTC",
+  "updated_at": "2026-12-17 05:43 UTC",
   "spx": {
     "dates": [
       "11/25",
@@ -227,17 +227,17 @@
   },
   "fed_policy": {
     "effr": 4.14,
-    "implied_rate": 4.35,
+    "implied_rate": 4.07,
     "source": "ZQ期货",
-    "diff_bps": 21
+    "diff_bps": -7
   },
-  "put_call": 0.6,
+  "put_call": 0.62,
   "polymarket_fed": {
     "meeting": "1月议息",
     "action": "加息25bp",
     "direction": "hike",
     "prob": 78.5,
-    "runner_up": "次选 按兵不动 20.5%",
+    "runner_up": "次选 按兵不动 19.5%",
     "event_title": "Fed Decision in January?"
   },
   "cftc_spx": {
