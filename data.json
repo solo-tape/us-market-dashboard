@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 00:36 UTC",
+  "updated_at": "2026-12-19 04:59 UTC",
   "spx": {
     "dates": [
       "11/30",
@@ -178,7 +178,7 @@
     "tips10": 2.86
   },
   "cnn": 40.4,
-  "s5fi": 43.23,
+  "s5fi": 43.14,
   "aaii": {
     "dates": [
       "10/29",
@@ -231,7 +231,7 @@
     "source": "ZQ期货",
     "diff_bps": 39
   },
-  "put_call": 0.63,
+  "put_call": 0.62,
   "polymarket_fed": {
     "meeting": "1月议息",
     "action": "加息25bp",
