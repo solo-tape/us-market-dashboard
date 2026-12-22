@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 02:42 UTC",
+  "updated_at": "2026-12-22 06:37 UTC",
   "spx": {
     "dates": [
       "12/01",
@@ -231,7 +231,7 @@
     "source": "ZQ期货",
     "diff_bps": 21
   },
-  "put_call": 0.62,
+  "put_call": 0.61,
   "polymarket_fed": {
     "meeting": "1月议息",
     "action": "加息25bp",
