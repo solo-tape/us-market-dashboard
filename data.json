@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 01:31 UTC",
+  "updated_at": "2026-12-24 05:56 UTC",
   "spx": {
     "dates": [
       "12/03",
@@ -72,14 +72,14 @@
       10194.41,
       10125.62,
       9662.64,
-      9831.26
+      9831.27
     ],
-    "latest": 9831.26,
+    "latest": 9831.27,
     "sox_spx_ratio": 1.332,
     "sox_spx_50ma": 1.35
   },
   "vix_term": {
-    "VIX1D": 12.42,
+    "VIX1D": 13.03,
     "VIX9D": 12.75,
     "VIX": 15.68,
     "VIX3M": 19.16,
@@ -178,7 +178,7 @@
     "tips10": 2.86
   },
   "cnn": 48.7,
-  "s5fi": 42.74,
+  "s5fi": 46.28,
   "aaii": {
     "dates": [
       "08/20",
@@ -231,13 +231,13 @@
     "source": "ZQ期货",
     "diff_bps": 22
   },
-  "put_call": 0.61,
+  "put_call": 0.6,
   "polymarket_fed": {
     "meeting": "1月议息",
     "action": "加息25bp",
     "direction": "hike",
     "prob": 87.5,
-    "runner_up": "次选 按兵不动 11.5%",
+    "runner_up": "次选 按兵不动 10.5%",
     "event_title": "Fed Decision in January?"
   },
   "cftc_spx": {
