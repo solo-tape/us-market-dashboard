@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 00:29 UTC",
+  "updated_at": "2026-12-29 03:44 UTC",
   "spx": {
     "dates": [
       "12/07",
@@ -236,7 +236,7 @@
     "meeting": "1月议息",
     "action": "加息25bp",
     "direction": "hike",
-    "prob": 87.5,
+    "prob": 86.5,
     "runner_up": "次选 按兵不动 11.5%",
     "event_title": "Fed Decision in January?"
   },
