@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 03:44 UTC",
+  "updated_at": "2026-12-29 06:58 UTC",
   "spx": {
     "dates": [
       "12/07",
@@ -177,7 +177,7 @@
     "spread_2s10s": 0.19,
     "tips10": 2.87
   },
-  "cnn": 52.3,
+  "cnn": 52.2,
   "s5fi": 53.88,
   "aaii": {
     "dates": [
@@ -236,7 +236,7 @@
     "meeting": "1月议息",
     "action": "加息25bp",
     "direction": "hike",
-    "prob": 86.5,
+    "prob": 87.5,
     "runner_up": "次选 按兵不动 11.5%",
     "event_title": "Fed Decision in January?"
   },
