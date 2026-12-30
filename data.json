@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 06:06 UTC",
+  "updated_at": "2026-12-30 08:36 UTC",
   "spx": {
     "dates": [
       "12/08",
@@ -81,9 +81,9 @@
   "vix_term": {
     "VIX1D": 10.46,
     "VIX9D": 13.08,
-    "VIX": 15.55,
+    "VIX": 15.82,
     "VIX3M": 18.45,
-    "ratio": 0.84
+    "ratio": 0.86
   },
   "hy_oas": {
     "dates": [
@@ -227,9 +227,9 @@
   },
   "fed_policy": {
     "effr": 4.14,
-    "implied_rate": 4.07,
+    "implied_rate": 4.35,
     "source": "ZQ期货",
-    "diff_bps": -7
+    "diff_bps": 21
   },
   "put_call": 0.58,
   "polymarket_fed": {
