@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 06:06 UTC",
+  "updated_at": "2026-12-31 08:34 UTC",
   "spx": {
     "dates": [
       "12/09",
@@ -81,9 +81,9 @@
   "vix_term": {
     "VIX1D": 14.69,
     "VIX9D": 14.8,
-    "VIX": 16.82,
+    "VIX": 17.65,
     "VIX3M": 19.12,
-    "ratio": 0.88
+    "ratio": 0.92
   },
   "hy_oas": {
     "dates": [
