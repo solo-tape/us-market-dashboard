@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 05:57 UTC",
+  "updated_at": "2027-01-02 08:27 UTC",
   "spx": {
     "dates": [
       "12/10",
@@ -237,7 +237,7 @@
     "action": "加息25bp",
     "direction": "hike",
     "prob": 90.5,
-    "runner_up": "次选 按兵不动 8.5%",
+    "runner_up": "次选 按兵不动 7.5%",
     "event_title": "Fed Decision in January?"
   },
   "cftc_spx": {
